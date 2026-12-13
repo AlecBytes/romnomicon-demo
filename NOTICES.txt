@@ -1,6 +1,6 @@
 ROMnomicon web demo | GPL-3.0-only
-Revision 2e8217d0ec0b29b0a7f3bbc752858fc349a73b20
-SOURCE.zip SHA256 10cb1394d3d4456cf22cf6260ccd36a2069cdb256140cb81461a8bf5de4e0548
+Revision 9a92d2cb81f7c49279feea37815b47ac17f58be6
+SOURCE.zip SHA256 637e563eff62e5c543c6079c2c1045faad202211e06c0b4b09e95a5f4d5fd96b
 
 # ROMnomicon interactive demo
 
