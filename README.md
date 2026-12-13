@@ -10,9 +10,9 @@ ROMnomicon is a Windows desktop application designed to make maintaining retro g
 
 ## Try the demo
 
-> **The interactive web demo is temporarily paused** while I prepare ROMnomicon for open-source distribution.
+**[Launch the interactive web demo](https://www.alecbytes.com/romnomicon-demo)**
 
-When available, the demo runs the same Angular interface as the desktop application, using a simulated ROM library, handhelds and SD cards. Explore the app and try its workflows without installing anything.
+The demo runs the same Angular interface as the desktop application, using a simulated ROM library, handhelds and SD cards. Explore the app and try its workflows without installing anything.
 
 - All file operations are simulated; the demo does not access your local files or SD cards.
 - Changes are temporary and reset when you refresh the page.
