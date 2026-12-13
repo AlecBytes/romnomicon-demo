@@ -1,0 +1,27 @@
+{
+  "@angular/common": {
+    "integrity": "sha512-2lnNdImIHaeTmYqW+lEKeU9vPauNLz8NgM2MoZs7kV9D+CfPMi90F5VwRg0q16J/UiKS8uiYIYmUeaoo2wu4Pg==",
+    "license": "MIT",
+    "version": "21.2.26"
+  },
+  "@angular/core": {
+    "integrity": "sha512-EXALAnHRhhBj9WAYend5IIpFlpqPq+HM3OrHxBiWNQoqxOfFKnmRKGERLlX3FEDSzWQt+iZcZHpd2569Xo0pMA==",
+    "license": "MIT",
+    "version": "21.2.26"
+  },
+  "@angular/platform-browser": {
+    "integrity": "sha512-0yJN5FZX88SqdAnsmZC5E0MGpkQyG4CXjdWN3wTX3vFMsnetvm9MqyZKalxNFneucXV0KLrb8oRma5San3Hmeg==",
+    "license": "MIT",
+    "version": "21.2.26"
+  },
+  "rxjs": {
+    "integrity": "sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==",
+    "license": "Apache-2.0",
+    "version": "7.8.2"
+  },
+  "tslib": {
+    "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
+    "license": "0BSD",
+    "version": "2.9.1"
+  }
+}
